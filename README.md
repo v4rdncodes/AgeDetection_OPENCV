@@ -2,10 +2,6 @@
 
 This project uses Python and OpenCV's Deep Neural Network (DNN) module to perform real-time face detection and age estimation from a live webcam feed.
 
-![A demo of the age detection app showing a face with a bounding box and an age label like '(25-32)'](demo.png)
-
-*(You can replace `demo.png` with a screenshot or GIF of your application running)*
-
 ## How It Works
 
 The script uses two pre-trained Caffe models:
